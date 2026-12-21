@@ -1,0 +1,6 @@
+{
+  "name": "JavaCraft",
+  "description": "Landscape Minecraft Java launcher UI and Smart Crash Analyzer tuned for ARM Mali devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
